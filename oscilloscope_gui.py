@@ -28,6 +28,8 @@ from PyQt5.QtGui import QColor, QFont, QPalette
 
 import pyqtgraph as pg
 
+print("hello world")
+
 # ── Constants ────────────────────────────────────────────────────────────────
 BAUD_RATE       = 921600
 FRAME_HEADER    = bytes([0xAA, 0x55])
